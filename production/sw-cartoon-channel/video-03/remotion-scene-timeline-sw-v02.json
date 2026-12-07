@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 1,
+  "project": "Akili Hack — Video 3",
+  "version": "v02-review-draft",
+  "language": "sw",
+  "title": "Mamba na Mkunga wa Umeme — Nani Ataachia?",
+  "durationSeconds": 50,
+  "fps": 24,
+  "frameCount": 1200,
+  "width": 720,
+  "height": 1280,
+  "aspectRatio": "9:16",
+  "approxVoiceoverWordCount": 99,
+  "phaseCount": 2,
+  "shotsPerPhase": 10,
+  "narrativeRules": [
+    "The animal encounter is a dramatized fable; show “TASWIRA YA KUBUNI” once at the opening only, with no repeated fiction disclaimers.",
+    "The 860 V peak belongs to one measured Electrophorus voltai specimen; do not imply it was measured during the illustrated encounter.",
+    "Remove the five-minute timer and simulated zero-heart-rate graphic; do not invent measurements or death mechanics.",
+    "Use the existing scene artwork in a faster, more varied cut; animate the available hand/limb pose keyframes and a visible natural blink where the supplied frames support it.",
+    "Use an authentic text-only AKILI HACK end card; no logo artwork, Altraware mark, or Altraware credit.",
+    "Distinguish constructive growth discomfort from ongoing harm to health, dignity, or peace; encourage trusted support and safe planning.",
+    "Keep Kiswahili narration and captions aligned; preserve the vertical 9:16 composition and accessible caption contrast.",
+    "Use restrained non-flashing movement and controlled cyan pulses; do not add strobe, graphic injury, or fake numeric HUD data."
+  ],
+  "factNotes": [
+    {
+      "claim": "A peak electrical discharge of 860 V was recorded in one Electrophorus voltai specimen; this is a species-specific record and not a reading from the dramatized encounter.",
+      "source": "https://www.nature.com/articles/s41467-019-11690-z",
+      "published": "2019-09-10"
+    }
+  ],
+  "brand": {
+    "markPath": null,
+    "sourcePath": null,
+    "usage": "No logo mark or Altraware credit. End card uses only clean AKILI HACK text, as requested."
+  },
+  "artDirection": {
+    "phase1": "South American tropical river at night; deep slate/teal, cyan electricity, restrained gold; clean 2D vector comic.",
+    "phase2": "Human metaphor in slate and river teal, warm sunrise gold emerging gradually; overlay all labels in Remotion.",
+    "flashPolicy": "Fast hard cuts and varied push/pan motion; restrained soft cyan pulses only, no strobe or aggressive shake.",
+    "logo": "No logo artwork. Show AKILI HACK as text only on the end card."
+  },
+  "imageSet": {
+    "directory": "images-v01/ (original stills) + images-v02/ (two pose/blink keyframes)",
+    "format": "jpeg",
+    "generated": 20,
+    "pending": 0,
+    "readyScenes": 20,
+    "needsRemakeScenes": 0,
+    "status": "artwork-complete",
+    "phaseBatches": [
+      {
+        "phaseId": "phase-1",
+        "sceneIds": [
+          "scene-01",
+          "scene-02",
+          "scene-03",
+          "scene-04",
+          "scene-05",
+          "scene-06",
+          "scene-07",
+          "scene-08",
+          "scene-09",
+          "scene-10"
+        ],
+        "generated": 10,
+        "pending": 0,
+        "ready": 10,
+        "needsRemake": 0
+      },
+      {
+        "phaseId": "phase-2",
+        "sceneIds": [
+          "scene-11",
+          "scene-12",
+          "scene-13",
+          "scene-14",
+          "scene-15",
+          "scene-16",
+          "scene-17",
+          "scene-18",
+          "scene-19",
+          "scene-20"
+        ],
+        "generated": 10,
+        "pending": 0,
+        "ready": 10,
+        "needsRemake": 0
+      }
+    ],
+    "totalBytes": 2527128,
+    "sourceResolution": "768x1376 generated; 9:16 crop in render",
+    "phase1Review": "All ten phase-1 images were visually checked. Scenes 04 and 06 were regenerated as continuous full-bleed scenes with no gray band or panel divider. Phase 2 proceeded after the user asked to continue.",
+    "phase2Review": "All ten Phase 2 images were visually checked. Scenes 12 and 16 were regenerated after a moderation block and oversized blank bands; the replacements are full-bleed and the protagonist remains consistent.",
+    "animationKeyframes": [
+      "images-v02/scene-11-blink-gesture.jpg",
+      "images-v02/scene-19-walk-keyframe.jpg"
+    ]
+  },
+  "audioTrack": {
+    "path": "audio-v02/voiceover-v02-sw-preview.wav",
+    "type": "tempo-fitted female Kiswahili TTS scratch track for human review; not approved final narration",
+    "sampleRate": 48000,
+    "channels": 2,
+    "durationFrames": 1200,
+    "durationSeconds": 50.0,
+    "music": "none",
+    "sfx": "none",
+    "status": "scratch-mix-ready-unapproved",
+    "captionsPath": "audio-v02/captions-v02-sw.srt",
+    "normalizationTargetLufs": -16,
+    "sourceTakes": [
+      "audio-v02/voiceover-01-section.wav",
+      "audio-v02/voiceover-02-section.wav",
+      "audio-v02/voiceover-03-section.wav",
+      "audio-v02/voiceover-04-section.wav"
+    ],
+    "tempoFitReport": "audio-v02/tempo-fit-report-v02.json",
+    "mixNotes": "Per-section leading/trailing TTS silence trimmed, tempo-fitted to section frame ranges, loudness-normalized to -16 LUFS; no music or SFX."
+  },
+  "sections": [
+    {
+      "id": "animal-hook",
+      "label": "PAMBANO · MWANZO",
+      "sceneIds": [
+        "scene-01",
+        "scene-02",
+        "scene-03",
+        "scene-04"
+      ],
+      "voiceover": "Mamba amemkamata mkunga—nani ataachia? Mkunga ajibu; maji yanaanza kumeta. Mshiko unazidi. Hatari inapanda. Rekodi ya kielelezo kimoja: volti mia nane na sitini.",
+      "wordCount": 22,
+      "startFrame": 0,
+      "endFrameExclusive": 252,
+      "startSeconds": 0.0,
+      "endSeconds": 10.5
+    },
+    {
+      "id": "animal-turn",
+      "label": "PAMBANO · MSHIKO UNALEGEA",
+      "sceneIds": [
+        "scene-05",
+        "scene-06",
+        "scene-07",
+        "scene-08",
+        "scene-09"
+      ],
+      "voiceover": "Mamba hasogei. Mkunga anajisukuma. Kila mshtuko—nguvu zinapungua. Halafu, mshiko unalegea. Pambano linaisha. Maji yanatulia. Swali linabaki: nani ataachia?",
+      "wordCount": 18,
+      "startFrame": 252,
+      "endFrameExclusive": 504,
+      "startSeconds": 10.5,
+      "endSeconds": 21.0
+    },
+    {
+      "id": "human-question",
+      "label": "SWALI LINAGEUKA KWETU",
+      "sceneIds": [
+        "scene-10",
+        "scene-11",
+        "scene-12",
+        "scene-13",
+        "scene-14",
+        "scene-15"
+      ],
+      "voiceover": "Sasa geuza swali kwako: unashikilia nini? Uhusiano, kazi, au mazoea? Woga husema: “Baki hapa.” Kiburi huongeza: “Nimewekeza miaka.” Lakini muda ulioweka si deni. Si kila changamoto inahitaji kuachia.",
+      "wordCount": 28,
+      "startFrame": 504,
+      "endFrameExclusive": 816,
+      "startSeconds": 21.0,
+      "endSeconds": 34.0
+    },
+    {
+      "id": "wise-release",
+      "label": "CHAGUA KWA HEKIMA",
+      "sceneIds": [
+        "scene-16",
+        "scene-17",
+        "scene-18",
+        "scene-19",
+        "scene-20"
+      ],
+      "voiceover": "Maumivu ya kukua yanaweza kujenga. Madhara kwa afya, utu au amani yakidumu, chukua hatua. Tafuta mtu unayemwamini. Usibebe peke yako. Panga usalama, kisha chagua kwa utulivu. Kuachia kwa wakati ni ujasiri.",
+      "wordCount": 31,
+      "startFrame": 816,
+      "endFrameExclusive": 1200,
+      "startSeconds": 34.0,
+      "endSeconds": 50.0
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "label": "PAMBANO · MAMBA NA MKUNGA",
+      "sceneIds": [
+        "scene-01",
+        "scene-02",
+        "scene-03",
+        "scene-04",
+        "scene-05",
+        "scene-06",
+        "scene-07",
+        "scene-08",
+        "scene-09",
+        "scene-10"
+      ],
+      "startFrame": 0,
+      "endFrameExclusive": 554,
+      "startSeconds": 0.0,
+      "endSeconds": 23.083333,
+      "artworkBatch": "01 · original scenes 01–10"
+    },
+    {
+      "id": "phase-2",
+      "label": "SWALI KWAKO · KAMBA ZA MAISHA",
+      "sceneIds": [
+        "scene-11",
+        "scene-12",
+        "scene-13",
+        "scene-14",
+        "scene-15",
+        "scene-16",
+        "scene-17",
+        "scene-18",
+        "scene-19",
+        "scene-20"
+      ],
+      "startFrame": 554,
+      "endFrameExclusive": 1200,
+      "startSeconds": 23.083333,
+      "endSeconds": 50.0,
+      "artworkBatch": "02 · original scenes 11–20"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "phase": "phase-1",
+      "shotNumber": 1,
+      "startFrame": 0,
+      "endFrameExclusive": 60,
+      "durationFrames": 60,
+      "startSeconds": 0.0,
+      "endSeconds": 2.5,
+      "durationSeconds": 2.5,
+      "voiceover": "Mamba amemkamata mkunga—nani ataachia?",
+      "caption": {
+        "text": "Mamba amemkamata mkunga—\nnani ataachia?",
+        "highlight": "nani ataachia?",
+        "startFrame": 0,
+        "endFrameExclusive": 60
+      },
+      "visualPrompt": "Opening high-stakes establishing shot at a moonlit South American river: the same olive-green caiman has just clamped onto the long electric eel, both readable in the lower two-thirds; a restrained turquoise spark lights the ripples and reeds. Deep slate and river teal, crisp 2D vector comic, non-graphic.",
+      "imagePath": "images-v01/scene-01.jpg",
+      "imageStatus": "ready",
+      "hudCallout": {
+        "kind": "hook",
+        "value": "MAMBA × MKUNGA",
+        "footnote": "TASWIRA YA KUBUNI"
+      },
+      "cameraMotion": "snap_push",
+      "microAnimation": "idle_breath",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-02",
+      "phase": "phase-1",
+      "shotNumber": 2,
+      "startFrame": 60,
+      "endFrameExclusive": 112,
+      "durationFrames": 52,
+      "startSeconds": 2.5,
+      "endSeconds": 4.666667,
+      "durationSeconds": 2.166667,
+      "voiceover": "Mkunga ajibu; maji yanaanza kumeta.",
+      "caption": {
+        "text": "Mkunga ajibu; maji\nyanaanza kumeta.",
+        "highlight": "maji",
+        "startFrame": 60,
+        "endFrameExclusive": 112
+      },
+      "visualPrompt": "Closer side view of the same caiman holding the same eel at the waterline, tension in the ripple shapes, a few cyan glints. Suspenseful but no injury; moonlit jungle silhouettes.",
+      "imagePath": "images-v01/scene-02.jpg",
+      "imageStatus": "ready",
+      "hudCallout": {
+        "kind": "impact",
+        "value": "MSHTUKO!"
+      },
+      "cameraMotion": "whip_right",
+      "microAnimation": "electric_pulse",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-03",
+      "phase": "phase-1",
+      "shotNumber": 3,
+      "startFrame": 112,
+      "endFrameExclusive": 168,
+      "durationFrames": 56,
+      "startSeconds": 4.666667,
+      "endSeconds": 7.0,
+      "durationSeconds": 2.333333,
+      "voiceover": "Mshiko unazidi. Hatari inapanda.",
+      "caption": {
+        "text": "Mshiko unazidi.\nHatari inapanda.",
+        "highlight": "Hatari",
+        "startFrame": 112,
+        "endFrameExclusive": 168
+      },
+      "visualPrompt": "The same electric eel releases a visible but controlled electric pulse around the caiman's mouth; the animal designs remain consistent, with small bubbles and softly glowing water.",
+      "imagePath": "images-v01/scene-03.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "snap_push",
+      "microAnimation": "subtle_bob",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-04",
+      "phase": "phase-1",
+      "shotNumber": 4,
+      "startFrame": 168,
+      "endFrameExclusive": 252,
+      "durationFrames": 84,
+      "startSeconds": 7.0,
+      "endSeconds": 10.5,
+      "durationSeconds": 3.5,
+      "voiceover": "Rekodi ya kielelezo kimoja: volti mia nane na sitini.",
+      "caption": {
+        "text": "Rekodi ya kielelezo kimoja:\nvolti 860*",
+        "highlight": "volti 860",
+        "startFrame": 168,
+        "endFrameExclusive": 252
+      },
+      "visualPrompt": "Underwater view of the same blue-teal electric eel with muted gold underside and the same olive caiman farther back. Let soft cyan currents curve through continuous dark river water. Fill the whole vertical canvas edge to edge, including the lower fifth with dark water and roots; no blank gray band, no framing, no inset panel, no horizontal divider. No numbers or symbols.",
+      "imagePath": "images-v01/scene-04.jpg",
+      "imageStatus": "ready",
+      "hudCallout": {
+        "kind": "fact",
+        "value": "REKODI · VOLTI 860*",
+        "footnote": "*Kielelezo kimoja cha Electrophorus voltai; si kipimo cha tukio hili."
+      },
+      "cameraMotion": "fact_punch",
+      "microAnimation": "gold_glow",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-05",
+      "phase": "phase-1",
+      "shotNumber": 5,
+      "startFrame": 252,
+      "endFrameExclusive": 304,
+      "durationFrames": 52,
+      "startSeconds": 10.5,
+      "endSeconds": 12.666667,
+      "durationSeconds": 2.166667,
+      "voiceover": "Mamba hasogei. Mkunga anajisukuma.",
+      "caption": {
+        "text": "Mamba hasogei.\nMkunga anajisukuma.",
+        "highlight": "anajisukuma",
+        "startFrame": 252,
+        "endFrameExclusive": 304
+      },
+      "visualPrompt": "The caiman tightens its grip in the dramatized encounter; side profile, rippling water, muted cyan arcs, readable animal silhouettes, no blood or wounds.",
+      "imagePath": "images-v01/scene-05.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "whip_left",
+      "microAnimation": "subtle_bob",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-06",
+      "phase": "phase-1",
+      "shotNumber": 6,
+      "startFrame": 304,
+      "endFrameExclusive": 352,
+      "durationFrames": 48,
+      "startSeconds": 12.666667,
+      "endSeconds": 14.666667,
+      "durationSeconds": 2.0,
+      "voiceover": "Kila mshtuko—nguvu zinapungua.",
+      "caption": {
+        "text": "Kila mshtuko—\nnguvu zinapungua.",
+        "highlight": "nguvu zinapungua",
+        "startFrame": 304,
+        "endFrameExclusive": 352
+      },
+      "visualPrompt": "Water-level view of the same olive caiman and blue-teal eel as a soft electric current spreads through the river; the animals remain intact and non-graphic. Make one continuous full-bleed scene from the top edge to the bottom edge, with no separate panel or horizontal dividing line. Deep slate and river teal, controlled small cyan sparks, subtle cel shading and paper grain; no text, numbers, UI, borders or frame.",
+      "imagePath": "images-v01/scene-06.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "pulse_zoom",
+      "microAnimation": "electric_pulse",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-07",
+      "phase": "phase-1",
+      "shotNumber": 7,
+      "startFrame": 352,
+      "endFrameExclusive": 400,
+      "durationFrames": 48,
+      "startSeconds": 14.666667,
+      "endSeconds": 16.666667,
+      "durationSeconds": 2.0,
+      "voiceover": "Halafu, mshiko unalegea.",
+      "caption": {
+        "text": "Halafu, mshiko\nunalegea.",
+        "highlight": "unalegea",
+        "startFrame": 352,
+        "endFrameExclusive": 400
+      },
+      "visualPrompt": "The same caiman still grips the eel underwater as a few bubbles drift upward and the electrical glow fades gently. Calm side-on composition; simple dark teal water leaves generous open negative space on the right. No text or interface.",
+      "imagePath": "images-v01/scene-07.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "snap_pull",
+      "microAnimation": "subtle_bob",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-08",
+      "phase": "phase-1",
+      "shotNumber": 8,
+      "startFrame": 400,
+      "endFrameExclusive": 450,
+      "durationFrames": 50,
+      "startSeconds": 16.666667,
+      "endSeconds": 18.75,
+      "durationSeconds": 2.083333,
+      "voiceover": "Pambano linaisha. Maji yanatulia.",
+      "caption": {
+        "text": "Pambano linaisha.\nMaji yanatulia.",
+        "highlight": "yanatulia",
+        "startFrame": 400,
+        "endFrameExclusive": 450
+      },
+      "visualPrompt": "Wide underwater shot: the same caiman slowly begins to sink through deep blue-green water while the eel's glow remains faint in the distance; soft haze and descending bubbles, no carcass detail.",
+      "imagePath": "images-v01/scene-08.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "tilt_down",
+      "microAnimation": "quiet_hold",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-09",
+      "phase": "phase-1",
+      "shotNumber": 9,
+      "startFrame": 450,
+      "endFrameExclusive": 504,
+      "durationFrames": 54,
+      "startSeconds": 18.75,
+      "endSeconds": 21.0,
+      "durationSeconds": 2.25,
+      "voiceover": "Swali linabaki: nani ataachia?",
+      "caption": {
+        "text": "Swali linabaki:\nnani ataachia?",
+        "highlight": "nani ataachia?",
+        "startFrame": 450,
+        "endFrameExclusive": 504
+      },
+      "visualPrompt": "Non-gory conceptual cutaway of the same caiman underwater: translucent simple rib and heart silhouettes, a small gold heart-light fading gently. Clearly illustrative, not a realistic scan; no wounds.",
+      "imagePath": "images-v01/scene-09.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "slow_hold",
+      "microAnimation": "quiet_hold",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-10",
+      "phase": "phase-1",
+      "shotNumber": 10,
+      "startFrame": 504,
+      "endFrameExclusive": 554,
+      "durationFrames": 50,
+      "startSeconds": 21.0,
+      "endSeconds": 23.083333,
+      "durationSeconds": 2.083333,
+      "voiceover": "Sasa geuza swali kwako: unashikilia nini?",
+      "caption": {
+        "text": "Geuza swali kwako:\nunashikilia nini?",
+        "highlight": "unashikilia nini?",
+        "startFrame": 504,
+        "endFrameExclusive": 554
+      },
+      "visualPrompt": "The caiman and eel become quieter silhouettes in the dark water; the ripples soften and one loose golden line in the reflection hints at a life-rope metaphor, preparing a gentle transition to the human story.",
+      "imagePath": "images-v01/scene-10.jpg",
+      "imageStatus": "ready",
+      "hudCallout": {
+        "kind": "bridge",
+        "value": "NA WEWE?"
+      },
+      "cameraMotion": "whip_right",
+      "microAnimation": "snap_in",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-11",
+      "phase": "phase-2",
+      "shotNumber": 11,
+      "startFrame": 554,
+      "endFrameExclusive": 604,
+      "durationFrames": 50,
+      "startSeconds": 23.083333,
+      "endSeconds": 25.166667,
+      "durationSeconds": 2.083333,
+      "voiceover": "Uhusiano, kazi, au mazoea?",
+      "caption": {
+        "text": "Uhusiano? Kazi?\nMazoea?",
+        "highlight": "Mazoea?",
+        "startFrame": 554,
+        "endFrameExclusive": 604
+      },
+      "visualPrompt": "The same adult East African woman in her early 30s, deep brown skin, short natural twists tied back, muted indigo jacket, stands calmly holding three separate slack golden strands across her open palms; each ends near a clay heart, plain work satchel, and blank phone. Thoughtful, composed, dark slate and river teal.",
+      "imagePath": "images-v01/scene-11.jpg",
+      "imageStatus": "ready",
+      "hudCallout": {
+        "kind": "labels",
+        "value": [
+          "UHUSIANO",
+          "KAZI",
+          "MAZOEA"
+        ]
+      },
+      "cameraMotion": "snap_push",
+      "microAnimation": "idle_breath",
+      "alternateImagePath": "images-v02/scene-11-blink-gesture.jpg"
+    },
+    {
+      "id": "scene-12",
+      "phase": "phase-2",
+      "shotNumber": 12,
+      "startFrame": 604,
+      "endFrameExclusive": 656,
+      "durationFrames": 52,
+      "startSeconds": 25.166667,
+      "endSeconds": 27.333333,
+      "durationSeconds": 2.166667,
+      "voiceover": "Woga husema: “Baki hapa.”",
+      "caption": {
+        "text": "Woga husema:\n“Baki hapa.”",
+        "highlight": "Baki hapa",
+        "startFrame": 604,
+        "endFrameExclusive": 656
+      },
+      "visualPrompt": "The same adult East African woman, early 30s, deep brown skin, short natural twists tied back, and muted indigo jacket gently studies a small intact clay heart beside a loose golden strand on a dark slate table. Her hands are open and relaxed, expression thoughtful; quiet symbolic relationship metaphor, no partner shown. Vertical 9:16 full-bleed single-frame 2D vector-comic illustration, crisp shapes, controlled cel shading, subtle grain, deep slate/teal with warm gold. No text, injury, UI, logos, watermarks, borders, panels, grids or collage.",
+      "imagePath": "images-v01/scene-12.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "whip_left",
+      "microAnimation": "head_turn",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-13",
+      "phase": "phase-2",
+      "shotNumber": 13,
+      "startFrame": 656,
+      "endFrameExclusive": 708,
+      "durationFrames": 52,
+      "startSeconds": 27.333333,
+      "endSeconds": 29.5,
+      "durationSeconds": 2.166667,
+      "voiceover": "Kiburi huongeza: “Nimewekeza miaka.”",
+      "caption": {
+        "text": "Kiburi huongeza:\n“Nimewekeza miaka.”",
+        "highlight": "Nimewekeza miaka",
+        "startFrame": 656,
+        "endFrameExclusive": 708
+      },
+      "visualPrompt": "The same woman faces a dim office doorway and simple work desk; one loose strand leads toward an unbranded work satchel. Grounded East African interior, showing a hard job without implying she must quit.",
+      "imagePath": "images-v01/scene-13.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "snap_push",
+      "microAnimation": "shoulder_breath",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-14",
+      "phase": "phase-2",
+      "shotNumber": 14,
+      "startFrame": 708,
+      "endFrameExclusive": 764,
+      "durationFrames": 56,
+      "startSeconds": 29.5,
+      "endSeconds": 31.833333,
+      "durationSeconds": 2.333333,
+      "voiceover": "Lakini muda ulioweka si deni.",
+      "caption": {
+        "text": "Muda ulioweka\nsi deni.",
+        "highlight": "si deni",
+        "startFrame": 708,
+        "endFrameExclusive": 764
+      },
+      "visualPrompt": "The same woman pauses beside a simple table with a generic blank phone, abstract circular motifs and a loose golden strand in an open curve; calm awareness, no app or brand interface.",
+      "imagePath": "images-v01/scene-14.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "whip_right",
+      "microAnimation": "hand_shift",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-15",
+      "phase": "phase-2",
+      "shotNumber": 15,
+      "startFrame": 764,
+      "endFrameExclusive": 816,
+      "durationFrames": 52,
+      "startSeconds": 31.833333,
+      "endSeconds": 34.0,
+      "durationSeconds": 2.166667,
+      "voiceover": "Si kila changamoto inahitaji kuachia.",
+      "caption": {
+        "text": "Si kila changamoto\ninahitaji kuachia.",
+        "highlight": "Si kila changamoto",
+        "startFrame": 764,
+        "endFrameExclusive": 816
+      },
+      "visualPrompt": "The same woman looks back at a long curving trail of golden footprints while holding one loose strand; the marks suggest time invested and pride, dark slate with a warm rim light.",
+      "imagePath": "images-v01/scene-15.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "slow_hold",
+      "microAnimation": "quiet_hold",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-16",
+      "phase": "phase-2",
+      "shotNumber": 16,
+      "startFrame": 816,
+      "endFrameExclusive": 881,
+      "durationFrames": 65,
+      "startSeconds": 34.0,
+      "endSeconds": 36.708333,
+      "durationSeconds": 2.708333,
+      "voiceover": "Maumivu ya kukua yanaweza kujenga.",
+      "caption": {
+        "text": "Maumivu ya kukua\nyanaweza kujenga.",
+        "highlight": "yanaweza kujenga",
+        "startFrame": 816,
+        "endFrameExclusive": 881
+      },
+      "visualPrompt": "The same adult East African woman in her early 30s, deep brown skin, short natural twists tied back, plain muted indigo jacket, stands once at a fork in a riverside path, seen from behind. A stone staircase climbs toward dawn on the left; on the right, one loose golden strand rests along a darker path. Show one person only. Let the environment itself—sky, hills, stones and riverbank—fill the canvas naturally from top to bottom, with no blank rectangular bands, no frame and no divider. Vertical 9:16, full-bleed single-frame 2D vector-comic illustration, crisp shapes, controlled cel shading, subtle paper grain, deep slate and teal with gentle sunrise gold. Leave modest naturally textured sky above for two Kiswahili labels and dark path below for captions; no text, logos, watermarks, panels, grids or collage.",
+      "imagePath": "images-v01/scene-16.jpg",
+      "imageStatus": "ready",
+      "hudCallout": {
+        "kind": "compare",
+        "value": [
+          "MAUMIVU YA KUKUA",
+          "MADHARA YANAYODUMU"
+        ]
+      },
+      "cameraMotion": "tilt_up",
+      "microAnimation": "turn_toward_light",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-17",
+      "phase": "phase-2",
+      "shotNumber": 17,
+      "startFrame": 881,
+      "endFrameExclusive": 981,
+      "durationFrames": 100,
+      "startSeconds": 36.708333,
+      "endSeconds": 40.875,
+      "durationSeconds": 4.166667,
+      "voiceover": "Madhara kwa afya, utu au amani yakidumu, chukua hatua.",
+      "caption": {
+        "text": "Madhara kwa afya, utu au amani\nyakidumu—chukua hatua.",
+        "highlight": "chukua hatua",
+        "startFrame": 881,
+        "endFrameExclusive": 981
+      },
+      "visualPrompt": "The same woman pauses and studies the two directions, one palm open and shoulders settling; discernment rather than impulsive escape, with a soft sunrise line at the horizon.",
+      "imagePath": "images-v01/scene-17.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "snap_push",
+      "microAnimation": "emphasis_hold",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-18",
+      "phase": "phase-2",
+      "shotNumber": 18,
+      "startFrame": 981,
+      "endFrameExclusive": 1056,
+      "durationFrames": 75,
+      "startSeconds": 40.875,
+      "endSeconds": 44.0,
+      "durationSeconds": 3.125,
+      "voiceover": "Tafuta mtu unayemwamini. Usibebe peke yako.",
+      "caption": {
+        "text": "Tafuta mtu unayemwamini.\nUsibebe peke yako.",
+        "highlight": "mtu unayemwamini",
+        "startFrame": 981,
+        "endFrameExclusive": 1056
+      },
+      "visualPrompt": "The same woman speaks with a trusted older East African woman friend in a warmly lit doorway; both seated comfortably, a loose rope and unmarked plan card nearby, supportive and respectful.",
+      "imagePath": "images-v01/scene-18.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "pan_left",
+      "microAnimation": "hand_offer",
+      "alternateImagePath": null
+    },
+    {
+      "id": "scene-19",
+      "phase": "phase-2",
+      "shotNumber": 19,
+      "startFrame": 1056,
+      "endFrameExclusive": 1126,
+      "durationFrames": 70,
+      "startSeconds": 44.0,
+      "endSeconds": 46.916667,
+      "durationSeconds": 2.916667,
+      "voiceover": "Panga usalama, kisha chagua kwa utulivu.",
+      "caption": {
+        "text": "Panga usalama.\nChagua kwa utulivu.",
+        "highlight": "Panga usalama",
+        "startFrame": 1056,
+        "endFrameExclusive": 1126
+      },
+      "visualPrompt": "The same woman calmly loosens a golden strand from her hand and takes one careful step toward dawn; no sudden escape, warm light opens across a riverside path, face and hands visible.",
+      "imagePath": "images-v01/scene-19.jpg",
+      "imageStatus": "ready",
+      "hudCallout": null,
+      "cameraMotion": "walk_bob",
+      "microAnimation": "walk_cycle",
+      "alternateImagePath": "images-v02/scene-19-walk-keyframe.jpg"
+    },
+    {
+      "id": "scene-20",
+      "phase": "phase-2",
+      "shotNumber": 20,
+      "startFrame": 1126,
+      "endFrameExclusive": 1200,
+      "durationFrames": 74,
+      "startSeconds": 46.916667,
+      "endSeconds": 50.0,
+      "durationSeconds": 3.083333,
+      "voiceover": "Kuachia kwa wakati ni ujasiri.",
+      "caption": {
+        "text": "Kuachia kwa wakati\nni ujasiri.",
+        "highlight": "ni ujasiri",
+        "startFrame": 1126,
+        "endFrameExclusive": 1200
+      },
+      "visualPrompt": "Quiet hopeful sunrise ending: the same woman walks forward on a riverside path, small in the lower third; soft gold sun over teal water, rope rests behind, large uncluttered negative space in the upper-left for authentic logo and CTA.",
+      "imagePath": "images-v01/scene-20.jpg",
+      "imageStatus": "ready",
+      "hudCallout": {
+        "kind": "brand",
+        "value": "AKILI HACK"
+      },
+      "cameraMotion": "walk_bob",
+      "microAnimation": "walk_cycle",
+      "alternateImagePath": null
+    }
+  ],
+  "reviewRender": {
+    "path": "exports-v02/akili-hack-video-03-sw-v02-review-draft.mp4",
+    "status": "uploaded-review-draft-unapproved-scratch-narration",
+    "narrationApproved": false,
+    "frameCount": 1200,
+    "durationSeconds": 50,
+    "fps": 24,
+    "width": 720,
+    "height": 1280,
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "colorRange": "limited",
+    "colorSpace": "bt709",
+    "audioCodec": "aac",
+    "audioSampleRate": 48000,
+    "audioChannels": 2,
+    "fileBytes": 15001826,
+    "captionsPath": "audio-v02/captions-v02-sw.srt",
+    "fullDecode": "passed",
+    "captionCues": 20,
+    "sharingPermissionsChanged": false,
+    "driveUploadConfirmed": true,
+    "driveUploadName": "Akili Hack — Video 3 v02 review draft — BT.709 (scratch narration).mp4",
+    "driveFolderContext": "Same My Drive folder as the Video 2 v01/v02 review previews",
+    "driveFileId": "1dAhnIXGDZDqTVSR_qYvG2vuR4YsvPFre",
+    "driveUrl": "https://drive.google.com/file/d/1dAhnIXGDZDqTVSR_qYvG2vuR4YsvPFre/view?usp=drivesdk"
+  }
+}

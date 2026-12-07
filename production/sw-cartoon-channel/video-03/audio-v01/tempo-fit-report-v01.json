@@ -1,0 +1,72 @@
+{
+  "status": "scratch-audio-built-unapproved",
+  "note": "Generated female Kiswahili TTS, tempo-fitted from four section takes for a 58-second review cut. Pronunciation and editorial approval still require a human listen.",
+  "output": "audio-v01/voiceover-v01-sw-preview.wav",
+  "captions": "audio-v01/captions-v01-sw.srt",
+  "target": {
+    "fps": 24,
+    "frameCount": 1392,
+    "durationSeconds": 58.0
+  },
+  "actualWav": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "sampleWidthBytes": 2,
+    "frames": 2784000,
+    "durationSeconds": 58.0
+  },
+  "segments": [
+    {
+      "section": "animal-hook",
+      "source": "audio-v01/voiceover-01-setup.wav",
+      "sourceDurationSeconds": 18.76,
+      "leadingSilenceSeconds": 0.312542,
+      "trailingSilenceSeconds": 0.426542,
+      "trimStartSeconds": 0.252542,
+      "trimEndSeconds": 18.413458,
+      "atempo": 1.248888,
+      "startFrame": 0,
+      "endFrameExclusive": 349,
+      "targetDurationSeconds": 14.541667
+    },
+    {
+      "section": "animal-escalation",
+      "source": "audio-v01/voiceover-02-escalation.wav",
+      "sourceDurationSeconds": 22.12,
+      "leadingSilenceSeconds": 0.345958,
+      "trailingSilenceSeconds": 0.411708,
+      "trimStartSeconds": 0.285958,
+      "trimEndSeconds": 21.788292,
+      "atempo": 1.487193,
+      "startFrame": 349,
+      "endFrameExclusive": 696,
+      "targetDurationSeconds": 14.458333
+    },
+    {
+      "section": "human-metaphor",
+      "source": "audio-v01/voiceover-03-metaphor.wav",
+      "sourceDurationSeconds": 19.52,
+      "leadingSilenceSeconds": 0.284792,
+      "trailingSilenceSeconds": 0.3625,
+      "trimStartSeconds": 0.224792,
+      "trimEndSeconds": 19.2375,
+      "atempo": 1.315,
+      "startFrame": 696,
+      "endFrameExclusive": 1043,
+      "targetDurationSeconds": 14.458333
+    },
+    {
+      "section": "wise-release",
+      "source": "audio-v01/voiceover-04-guidance.wav",
+      "sourceDurationSeconds": 20.64,
+      "leadingSilenceSeconds": 0.324667,
+      "trailingSilenceSeconds": 0.393958,
+      "trimStartSeconds": 0.264667,
+      "trimEndSeconds": 20.326042,
+      "atempo": 1.379579,
+      "startFrame": 1043,
+      "endFrameExclusive": 1392,
+      "targetDurationSeconds": 14.541667
+    }
+  ]
+}

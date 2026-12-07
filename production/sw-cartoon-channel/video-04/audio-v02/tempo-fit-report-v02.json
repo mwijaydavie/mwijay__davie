@@ -1,0 +1,24 @@
+{
+  "status": "scratch-audio-slowed-unapproved",
+  "note": "Existing Swanglish TTS scratch mix slowed slightly with pitch-preserving atempo; this is not approved final narration.",
+  "source": "audio-v01/voiceover-v01-sw-en-preview.wav",
+  "output": "audio-v02/voiceover-v02-sw-en-preview.wav",
+  "captions": "audio-v02/captions-v02-sw-en.srt",
+  "inputDurationSeconds": 58.0,
+  "outputDurationSeconds": 60.0,
+  "slowdownFactor": 0.966667,
+  "rateReductionPercent": 3.333,
+  "target": {
+    "fps": 24,
+    "frameCount": 1440,
+    "durationSeconds": 60.0
+  },
+  "actualWav": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "sampleWidthBytes": 2,
+    "frames": 2880000,
+    "durationSeconds": 60.0
+  },
+  "narrationApproved": false
+}
