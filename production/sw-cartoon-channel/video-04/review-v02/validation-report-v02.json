@@ -1,0 +1,73 @@
+{
+  "checks": {
+    "h264": true,
+    "720x1280": true,
+    "yuv420p": true,
+    "bt709_limited_range": true,
+    "24fps_constant": true,
+    "1440_frames": true,
+    "60s_video": true,
+    "aac_audio": true,
+    "48k_stereo": true,
+    "60s_audio": true
+  },
+  "wavChecks": {
+    "wav_48k_stereo": true,
+    "wav_exact_60s": true
+  },
+  "generatedImageCount": 30,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 720,
+      "height": 1280,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "60.000000",
+      "nb_read_frames": "1440"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "60.011000",
+      "nb_read_frames": "2813"
+    }
+  ],
+  "render": {
+    "path": "exports-v02/akili-hack-the-compliment-trap-sw-en-v02-review-draft.mp4",
+    "status": "validated-review-draft-unapproved-scratch-narration",
+    "narrationApproved": false,
+    "frameCount": 1440,
+    "durationSeconds": 60,
+    "fps": 24,
+    "width": 720,
+    "height": 1280,
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "colorRange": "limited",
+    "colorSpace": "bt709",
+    "audioCodec": "aac",
+    "audioSampleRate": 48000,
+    "audioChannels": 2,
+    "fileBytes": 30272303,
+    "captionsPath": "audio-v02/captions-v02-sw-en.srt",
+    "fullDecode": "passed",
+    "captionCues": 20,
+    "sharingPermissionsChanged": false,
+    "driveUploadConfirmed": true,
+    "driveFileId": "1a3Hvd078qGAfbzQVzFOYSmqzv-1S47gu",
+    "driveFileName": "Akili Hack — Video 4 v02 image-based review draft — BT.709 (slowed scratch narration).mp4",
+    "driveWebViewLink": "https://drive.google.com/file/d/1a3Hvd078qGAfbzQVzFOYSmqzv-1S47gu/view?usp=drivesdk",
+    "driveFolderContext": "Same My Drive review folder as the earlier Akili Hack review drafts"
+  }
+}

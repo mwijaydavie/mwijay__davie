@@ -1,0 +1,12 @@
+.venv/
+exports-v01/*.mp4
+review-v01/stills/
+review-v01/rendered-stills/
+exports-v02/*.mp4
+review-v02/stills/
+review-v02/rendered-stills/
+review-v02/rendered-keyframes-contact.jpg
+exports-v03/*.mp4
+review-v03/stills/
+review-v03/rendered-stills/
+review-v03/rendered-keyframes-contact.jpg

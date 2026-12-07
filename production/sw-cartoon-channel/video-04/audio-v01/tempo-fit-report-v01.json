@@ -1,0 +1,72 @@
+{
+  "status": "scratch-audio-built-unapproved",
+  "note": "Swanglish TTS, tempo-fitted from four section takes for the v01 58-second review cut. Kiswahili pronunciation and editorial approval still require a human listen.",
+  "output": "audio-v01/voiceover-v01-sw-en-preview.wav",
+  "captions": "audio-v01/captions-v01-sw-en.srt",
+  "target": {
+    "fps": 24,
+    "frameCount": 1392,
+    "durationSeconds": 58.0
+  },
+  "actualWav": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "sampleWidthBytes": 2,
+    "frames": 2784000,
+    "durationSeconds": 58.0
+  },
+  "segments": [
+    {
+      "section": "hook-and-praise",
+      "source": "audio-v01/voiceover-01-section.wav",
+      "sourceDurationSeconds": 18.48,
+      "leadingSilenceSeconds": 0.0,
+      "trailingSilenceSeconds": 0.0,
+      "trimStartSeconds": 0.0,
+      "trimEndSeconds": 18.48,
+      "atempo": 1.331892,
+      "startFrame": 0,
+      "endFrameExclusive": 333,
+      "targetDurationSeconds": 13.875
+    },
+    {
+      "section": "the-trap",
+      "source": "audio-v01/voiceover-02-section.wav",
+      "sourceDurationSeconds": 15.44,
+      "leadingSilenceSeconds": 0.0,
+      "trailingSilenceSeconds": 0.0,
+      "trimStartSeconds": 0.0,
+      "trimEndSeconds": 15.44,
+      "atempo": 1.425231,
+      "startFrame": 333,
+      "endFrameExclusive": 593,
+      "targetDurationSeconds": 10.833333
+    },
+    {
+      "section": "what-research-says",
+      "source": "audio-v01/voiceover-03-section.wav",
+      "sourceDurationSeconds": 24.96,
+      "leadingSilenceSeconds": 0.0,
+      "trailingSilenceSeconds": 0.0,
+      "trimStartSeconds": 0.0,
+      "trimEndSeconds": 24.96,
+      "atempo": 1.373945,
+      "startFrame": 593,
+      "endFrameExclusive": 1029,
+      "targetDurationSeconds": 18.166667
+    },
+    {
+      "section": "honest-feedback",
+      "source": "audio-v01/voiceover-04-section.wav",
+      "sourceDurationSeconds": 20.48,
+      "leadingSilenceSeconds": 0.0,
+      "trailingSilenceSeconds": 0.0,
+      "trimStartSeconds": 0.0,
+      "trimEndSeconds": 20.48,
+      "atempo": 1.35405,
+      "startFrame": 1029,
+      "endFrameExclusive": 1392,
+      "targetDurationSeconds": 15.125
+    }
+  ]
+}

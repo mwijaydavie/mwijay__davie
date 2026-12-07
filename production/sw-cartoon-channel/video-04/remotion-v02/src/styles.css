@@ -1,0 +1,253 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #10232c;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.video-root,
+.scene-root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.scene-root {
+  background: #10232c;
+  color: #fff;
+}
+
+.scene-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.scene-art-alternate {
+  z-index: 1;
+}
+
+.art-shade {
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 19, 25, 0.16) 0%,
+    rgba(8, 19, 25, 0.015) 24%,
+    rgba(8, 19, 25, 0.015) 57%,
+    rgba(8, 19, 25, 0.20) 100%
+  );
+}
+
+.top-brand,
+.scene-count,
+.top-progress,
+.chapter-label,
+.research-note,
+.caption-card,
+.ending-lockup,
+.bottom-progress {
+  position: absolute;
+  z-index: 5;
+}
+
+.top-brand {
+  top: 30px;
+  left: 32px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.96);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+}
+
+.brand-name {
+  font-size: 15px;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+}
+
+.brand-divider {
+  opacity: 0.68;
+  font-size: 15px;
+}
+
+.brand-topic {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  opacity: 0.9;
+}
+
+.scene-count {
+  top: 31px;
+  right: 32px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  font-variant-numeric: tabular-nums;
+}
+
+.scene-count span {
+  opacity: 0.78;
+  font-weight: 500;
+}
+
+.top-progress {
+  top: 65px;
+  right: 32px;
+  left: 32px;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.34);
+}
+
+.top-progress div,
+.bottom-progress div {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.chapter-label {
+  top: 87px;
+  left: 32px;
+  max-width: calc(100% - 64px);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  line-height: 1.2;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.research-note {
+  top: 113px;
+  left: 32px;
+  padding: 6px 9px 5px;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 8px;
+  background: rgba(9, 22, 27, 0.62);
+  color: #fff;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  line-height: 1.1;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
+}
+
+.caption-card {
+  right: 30px;
+  bottom: 88px;
+  left: 30px;
+  padding: 15px 19px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-left: 5px solid;
+  border-radius: 17px;
+  background: rgba(7, 17, 22, 0.78);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(8px);
+  will-change: opacity;
+}
+
+.caption-section {
+  margin-bottom: 9px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.caption-copy {
+  color: #fff;
+  font-size: 29px;
+  font-weight: 650;
+  letter-spacing: -0.028em;
+  line-height: 1.17;
+  text-wrap: balance;
+  text-shadow: 0 2px 11px rgba(0, 0, 0, 0.28);
+}
+
+.caption-copy > div {
+  min-height: 1.17em;
+}
+
+.caption-lines-1 .caption-copy {
+  font-size: 34px;
+}
+
+.caption-lines-3 .caption-copy {
+  font-size: 25px;
+  line-height: 1.2;
+}
+
+.caption-lines-3 .caption-copy > div {
+  min-height: 1.2em;
+}
+
+.caption-highlight {
+  font-weight: 850;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.42);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.bottom-progress {
+  right: 32px;
+  bottom: 38px;
+  left: 32px;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.ending-lockup {
+  top: 40%;
+  left: 50%;
+  min-width: 470px;
+  padding: 24px 30px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  border-radius: 18px;
+  background: rgba(7, 20, 25, 0.42);
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.38);
+  transform: translateX(-50%);
+  backdrop-filter: blur(5px);
+}
+
+.ending-lockup div {
+  font-size: 39px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  line-height: 1.05;
+}
+
+.ending-lockup span {
+  display: block;
+  width: 65px;
+  height: 3px;
+  margin: 13px auto 0;
+  border-radius: 4px;
+  background: #63ddcf;
+}

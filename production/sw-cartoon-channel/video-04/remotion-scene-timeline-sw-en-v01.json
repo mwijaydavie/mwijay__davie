@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 1,
+  "project": "Akili Hack — Video 4",
+  "version": "v01-review-draft",
+  "language": "sw-en",
+  "title": "The Compliment Trap — Specific Feedback, Not Flattery",
+  "durationSeconds": 58,
+  "fps": 24,
+  "frameCount": 1392,
+  "width": 720,
+  "height": 1280,
+  "aspectRatio": "9:16",
+  "approxVoiceoverWordCount": 134,
+  "phaseCount": 4,
+  "shotsPerPhase": 5,
+  "narrativeRules": [
+    "Use everyday Swanglish, common English words, and short clear captions.",
+    "Do not claim exaggerated praise makes everyone lazy or guarantees worse work; use “can/may” and note people differ.",
+    "The cited research concerns children and learning; do not generalize it as proof about all adult employees or workplaces.",
+    "Praise specific effort/strategy truthfully, give actionable feedback, and provide support; do not endorse manipulative reverse psychology.",
+    "Meters are a visual metaphor only, not measured psychological data.",
+    "Build actual animated flat-vector characters with visible arm gestures, posture changes, and eye blinks.",
+    "Use a text-only AKILI HACK end card; no logo artwork or Altraware credit."
+  ],
+  "factNotes": [
+    {
+      "claim": "In controlled child-learning studies, person/ability praise was compared with effort/process praise. Some studies found lower persistence or more helpless responses after setbacks for children receiving person-focused praise than for children receiving process-focused praise. These are relative, short-term findings in child tasks/role-play, not proof that compliments universally harm performance or that the result applies to adult workplaces.",
+      "sourceIds": [
+        "Mueller & Dweck (1998)",
+        "Kamins & Dweck (1999)"
+      ]
+    }
+  ],
+  "brand": {
+    "markPath": null,
+    "usage": "No logo. End card uses only clean AKILI HACK text."
+  },
+  "artDirection": {
+    "style": "flat vector-comic with soft gradients, high-contrast captions, teal/blue office palette moving to warm gold for the solution.",
+    "characters": "Two recurring adults: Juma (new staff member) and a supportive boss/coach. Stylized but expressive, anatomically simple SVG rig.",
+    "animation": "Frame-driven arm gestures, posture changes, natural blinks, prop motion, bubble pops, and eased meter transitions.",
+    "logo": "No logo artwork; text-only AKILI HACK end card."
+  },
+  "audioTrack": {
+    "path": "audio-v01/voiceover-v01-sw-en-preview.wav",
+    "type": "tempo-fitted Swanglish TTS scratch track for human review; not approved final narration",
+    "sampleRate": 48000,
+    "channels": 2,
+    "durationFrames": 1392,
+    "durationSeconds": 58.0,
+    "music": "none",
+    "sfx": "none",
+    "status": "scratch-mix-ready-unapproved",
+    "captionsPath": "audio-v01/captions-v01-sw-en.srt",
+    "normalizationTargetLufs": -16,
+    "sourceTakes": [
+      "audio-v01/voiceover-01-section.wav",
+      "audio-v01/voiceover-02-section.wav",
+      "audio-v01/voiceover-03-section.wav",
+      "audio-v01/voiceover-04-section.wav"
+    ],
+    "tempoFitReport": "audio-v01/tempo-fit-report-v01.json",
+    "mixNotes": "Per-section TTS padding trimmed, tempo-fitted to section frame ranges, and normalized to -16 LUFS; no music or SFX."
+  },
+  "sections": [
+    {
+      "id": "hook-and-praise",
+      "label": "HOOK · SIFA NA PRESSURE",
+      "sceneIds": [
+        "scene-01",
+        "scene-02",
+        "scene-03",
+        "scene-04",
+        "scene-05"
+      ],
+      "voiceover": "Ukimsifia mtu “genius,” anaweza kuepuka challenge kesho. Sounds backwards? Ngoja tuone mfano. Juma ni new staff; report iko tayari. Boss anasema: “Wewe ni genius! Kazi yako iko perfect!” Lakini kuna data error.",
+      "wordCount": 32,
+      "startFrame": 0,
+      "endFrameExclusive": 333,
+      "startSeconds": 0.0,
+      "endSeconds": 13.875
+    },
+    {
+      "id": "the-trap",
+      "label": "THE TRAP · LABEL",
+      "sceneIds": [
+        "scene-06",
+        "scene-07",
+        "scene-08",
+        "scene-09",
+        "scene-10"
+      ],
+      "voiceover": "Juma anaiona, but anasita ku-edit. “Nikikosea, bado nitakuwa genius?” Kosa linaonekana proof kwamba si genius. Anachagua task rahisi, kulinda image yake. Hapo label inakuwa trap.",
+      "wordCount": 25,
+      "startFrame": 333,
+      "endFrameExclusive": 593,
+      "startSeconds": 13.875,
+      "endSeconds": 24.708333
+    },
+    {
+      "id": "what-research-says",
+      "label": "LEARNING · CONTEXT",
+      "sceneIds": [
+        "scene-11",
+        "scene-12",
+        "scene-13",
+        "scene-14",
+        "scene-15"
+      ],
+      "voiceover": "Sifa si mbaya by itself. Muhimu ni type, timing, na context. Baadhi ya tafiti za watoto zilinganisha “wewe ni smart” na sifa ya effort/strategy. Baada ya setback, process-praise group iliendelea zaidi kuliko walioitwa smart. Lakini si magic formula; watu na context hutofautiana.",
+      "wordCount": 42,
+      "startFrame": 593,
+      "endFrameExclusive": 1029,
+      "startSeconds": 24.708333,
+      "endSeconds": 42.875
+    },
+    {
+      "id": "honest-feedback",
+      "label": "FEEDBACK · NEXT STEP",
+      "sceneIds": [
+        "scene-16",
+        "scene-17",
+        "scene-18",
+        "scene-19",
+        "scene-20"
+      ],
+      "voiceover": "Badala ya genius, sema: “Ume-check sources vizuri.” Kisha: “Chart haiko clear—ongeza labels.” Mpe nafasi tena—tools, time, na support. Hii si reverse psychology ya kum-manipulate. Feedback: strong point, next step. Pongezi ziwe genuine. Follow Akili Hack.",
+      "wordCount": 35,
+      "startFrame": 1029,
+      "endFrameExclusive": 1392,
+      "startSeconds": 42.875,
+      "endSeconds": 58.0
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "shotNumber": 1,
+      "startFrame": 0,
+      "endFrameExclusive": 94,
+      "durationFrames": 94,
+      "startSeconds": 0.0,
+      "endSeconds": 3.916667,
+      "durationSeconds": 3.916667,
+      "voiceover": "Ukimsifia mtu “genius,” anaweza kuepuka challenge kesho. Sounds backwards?",
+      "caption": {
+        "text": "Ukimsifia mtu “genius,”\nanaweza kuepuka challenge kesho.\nSounds backwards?",
+        "highlight": "challenge",
+        "startFrame": 0,
+        "endFrameExclusive": 94
+      },
+      "beat": "hook",
+      "workerPose": "wonder",
+      "coachPose": "warm",
+      "visualCue": "badge",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.76,
+        "effort": 0.22,
+        "growth": 0.2
+      },
+      "cameraMotion": "punch_in"
+    },
+    {
+      "id": "scene-02",
+      "shotNumber": 2,
+      "startFrame": 94,
+      "endFrameExclusive": 125,
+      "durationFrames": 31,
+      "startSeconds": 3.916667,
+      "endSeconds": 5.208333,
+      "durationSeconds": 1.291667,
+      "voiceover": "Ngoja tuone mfano.",
+      "caption": {
+        "text": "Ngoja tuone mfano.",
+        "highlight": "mfano",
+        "startFrame": 94,
+        "endFrameExclusive": 125
+      },
+      "beat": "intro",
+      "workerPose": "talk",
+      "coachPose": "curious",
+      "visualCue": "example-card",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.72,
+        "effort": 0.24,
+        "growth": 0.28
+      },
+      "cameraMotion": "slide_right"
+    },
+    {
+      "id": "scene-03",
+      "shotNumber": 3,
+      "startFrame": 125,
+      "endFrameExclusive": 198,
+      "durationFrames": 73,
+      "startSeconds": 5.208333,
+      "endSeconds": 8.25,
+      "durationSeconds": 3.041667,
+      "voiceover": "Juma ni new staff; report iko tayari.",
+      "caption": {
+        "text": "Juma ni new staff;\nreport iko tayari.",
+        "highlight": "new staff",
+        "startFrame": 125,
+        "endFrameExclusive": 198
+      },
+      "beat": "setup",
+      "workerPose": "work",
+      "coachPose": "neutral",
+      "visualCue": "report",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.68,
+        "effort": 0.48,
+        "growth": 0.36
+      },
+      "cameraMotion": "hold"
+    },
+    {
+      "id": "scene-04",
+      "shotNumber": 4,
+      "startFrame": 198,
+      "endFrameExclusive": 291,
+      "durationFrames": 93,
+      "startSeconds": 8.25,
+      "endSeconds": 12.125,
+      "durationSeconds": 3.875,
+      "voiceover": "Boss anasema: “Wewe ni genius! Kazi yako iko perfect!”",
+      "caption": {
+        "text": "Boss: “Wewe ni genius!\nKazi yako iko perfect!”",
+        "highlight": "genius",
+        "startFrame": 198,
+        "endFrameExclusive": 291
+      },
+      "beat": "setup",
+      "workerPose": "praise",
+      "coachPose": "proud",
+      "visualCue": "bubble",
+      "dialogue": "Wewe ni genius! Kazi yako iko perfect!",
+      "meters": {
+        "comfort": 0.58,
+        "effort": 0.3,
+        "growth": 0.25
+      },
+      "cameraMotion": "punch_in"
+    },
+    {
+      "id": "scene-05",
+      "shotNumber": 5,
+      "startFrame": 291,
+      "endFrameExclusive": 333,
+      "durationFrames": 42,
+      "startSeconds": 12.125,
+      "endSeconds": 13.875,
+      "durationSeconds": 1.75,
+      "voiceover": "Lakini kuna data error.",
+      "caption": {
+        "text": "Lakini kuna\ndata error.",
+        "highlight": "error",
+        "startFrame": 291,
+        "endFrameExclusive": 333
+      },
+      "beat": "setup",
+      "workerPose": "notice",
+      "coachPose": "surprised",
+      "visualCue": "error-stamp",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.52,
+        "effort": 0.34,
+        "growth": 0.4
+      },
+      "cameraMotion": "tilt"
+    },
+    {
+      "id": "scene-06",
+      "shotNumber": 6,
+      "startFrame": 333,
+      "endFrameExclusive": 385,
+      "durationFrames": 52,
+      "startSeconds": 13.875,
+      "endSeconds": 16.041667,
+      "durationSeconds": 2.166667,
+      "voiceover": "Juma anaiona, but anasita ku-edit.",
+      "caption": {
+        "text": "Juma anaiona, but\nanasita ku-edit.",
+        "highlight": "anasita",
+        "startFrame": 333,
+        "endFrameExclusive": 385
+      },
+      "beat": "trap",
+      "workerPose": "hesitate",
+      "coachPose": "unsure",
+      "visualCue": "cursor-pause",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.42,
+        "effort": 0.26,
+        "growth": 0.58
+      },
+      "cameraMotion": "slide_left"
+    },
+    {
+      "id": "scene-07",
+      "shotNumber": 7,
+      "startFrame": 385,
+      "endFrameExclusive": 427,
+      "durationFrames": 42,
+      "startSeconds": 16.041667,
+      "endSeconds": 17.791667,
+      "durationSeconds": 1.75,
+      "voiceover": "“Nikikosea, bado nitakuwa genius?”",
+      "caption": {
+        "text": "“Nikikosea, bado\nnitakuwa genius?”",
+        "highlight": "genius",
+        "startFrame": 385,
+        "endFrameExclusive": 427
+      },
+      "beat": "trap",
+      "workerPose": "think",
+      "coachPose": "concerned",
+      "visualCue": "thought-bubble",
+      "dialogue": "Nikikosea, bado nitakuwa genius?",
+      "meters": {
+        "comfort": 0.34,
+        "effort": 0.2,
+        "growth": 0.7
+      },
+      "cameraMotion": "punch_in"
+    },
+    {
+      "id": "scene-08",
+      "shotNumber": 8,
+      "startFrame": 427,
+      "endFrameExclusive": 489,
+      "durationFrames": 62,
+      "startSeconds": 17.791667,
+      "endSeconds": 20.375,
+      "durationSeconds": 2.583333,
+      "voiceover": "Kosa linaonekana proof kwamba si genius.",
+      "caption": {
+        "text": "Kosa linaonekana proof\nkwamba si genius.",
+        "highlight": "proof",
+        "startFrame": 427,
+        "endFrameExclusive": 489
+      },
+      "beat": "trap",
+      "workerPose": "worry",
+      "coachPose": "concerned",
+      "visualCue": "identity-label",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.28,
+        "effort": 0.22,
+        "growth": 0.78
+      },
+      "cameraMotion": "hold"
+    },
+    {
+      "id": "scene-09",
+      "shotNumber": 9,
+      "startFrame": 489,
+      "endFrameExclusive": 551,
+      "durationFrames": 62,
+      "startSeconds": 20.375,
+      "endSeconds": 22.958333,
+      "durationSeconds": 2.583333,
+      "voiceover": "Anachagua task rahisi, kulinda image yake.",
+      "caption": {
+        "text": "Anachagua task rahisi,\nkulinda image yake.",
+        "highlight": "task rahisi",
+        "startFrame": 489,
+        "endFrameExclusive": 551
+      },
+      "beat": "trap",
+      "workerPose": "avoid",
+      "coachPose": "neutral",
+      "visualCue": "choice-cards",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.24,
+        "effort": 0.26,
+        "growth": 0.9
+      },
+      "cameraMotion": "slide_right"
+    },
+    {
+      "id": "scene-10",
+      "shotNumber": 10,
+      "startFrame": 551,
+      "endFrameExclusive": 593,
+      "durationFrames": 42,
+      "startSeconds": 22.958333,
+      "endSeconds": 24.708333,
+      "durationSeconds": 1.75,
+      "voiceover": "Hapo label inakuwa trap.",
+      "caption": {
+        "text": "Hapo label\ninakuwa trap.",
+        "highlight": "trap",
+        "startFrame": 551,
+        "endFrameExclusive": 593
+      },
+      "beat": "trap",
+      "workerPose": "pause",
+      "coachPose": "serious",
+      "visualCue": "label-knot",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.28,
+        "effort": 0.24,
+        "growth": 0.82
+      },
+      "cameraMotion": "punch_out"
+    },
+    {
+      "id": "scene-11",
+      "shotNumber": 11,
+      "startFrame": 593,
+      "endFrameExclusive": 645,
+      "durationFrames": 52,
+      "startSeconds": 24.708333,
+      "endSeconds": 26.875,
+      "durationSeconds": 2.166667,
+      "voiceover": "Sifa si mbaya by itself.",
+      "caption": {
+        "text": "Sifa si mbaya\nby itself.",
+        "highlight": "si mbaya",
+        "startFrame": 593,
+        "endFrameExclusive": 645
+      },
+      "beat": "nuance",
+      "workerPose": "open",
+      "coachPose": "neutral",
+      "visualCue": "balance-card",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.42,
+        "effort": 0.38,
+        "growth": 0.52
+      },
+      "cameraMotion": "hold"
+    },
+    {
+      "id": "scene-12",
+      "shotNumber": 12,
+      "startFrame": 645,
+      "endFrameExclusive": 707,
+      "durationFrames": 62,
+      "startSeconds": 26.875,
+      "endSeconds": 29.458333,
+      "durationSeconds": 2.583333,
+      "voiceover": "Muhimu ni type, timing, na context.",
+      "caption": {
+        "text": "Muhimu ni type,\ntiming, na context.",
+        "highlight": "type",
+        "startFrame": 645,
+        "endFrameExclusive": 707
+      },
+      "beat": "nuance",
+      "workerPose": "explain",
+      "coachPose": "coach",
+      "visualCue": "three-points",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.48,
+        "effort": 0.44,
+        "growth": 0.46
+      },
+      "cameraMotion": "slide_left"
+    },
+    {
+      "id": "scene-13",
+      "shotNumber": 13,
+      "startFrame": 707,
+      "endFrameExclusive": 842,
+      "durationFrames": 135,
+      "startSeconds": 29.458333,
+      "endSeconds": 35.083333,
+      "durationSeconds": 5.625,
+      "voiceover": "Baadhi ya tafiti za watoto zilinganisha “wewe ni smart” na sifa ya effort/strategy.",
+      "caption": {
+        "text": "Baadhi ya tafiti za watoto\nzilinganisha “wewe ni smart”\nna sifa ya effort/strategy.",
+        "highlight": "Tafiti za watoto",
+        "startFrame": 707,
+        "endFrameExclusive": 842
+      },
+      "beat": "evidence",
+      "workerPose": "listen",
+      "coachPose": "serious",
+      "visualCue": "learning-icon",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.44,
+        "effort": 0.5,
+        "growth": 0.55
+      },
+      "cameraMotion": "punch_in"
+    },
+    {
+      "id": "scene-14",
+      "shotNumber": 14,
+      "startFrame": 842,
+      "endFrameExclusive": 946,
+      "durationFrames": 104,
+      "startSeconds": 35.083333,
+      "endSeconds": 39.416667,
+      "durationSeconds": 4.333333,
+      "voiceover": "Baada ya setback, process-praise group iliendelea zaidi kuliko walioitwa smart.",
+      "caption": {
+        "text": "Baada ya setback, process-praise\ngroup iliendelea zaidi kuliko\nwalioitwa smart.",
+        "highlight": "iliendelea zaidi",
+        "startFrame": 842,
+        "endFrameExclusive": 946
+      },
+      "beat": "evidence",
+      "workerPose": "retry",
+      "coachPose": "encourage",
+      "visualCue": "growth-bars",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.64,
+        "effort": 0.62,
+        "growth": 0.68
+      },
+      "cameraMotion": "rise"
+    },
+    {
+      "id": "scene-15",
+      "shotNumber": 15,
+      "startFrame": 946,
+      "endFrameExclusive": 1029,
+      "durationFrames": 83,
+      "startSeconds": 39.416667,
+      "endSeconds": 42.875,
+      "durationSeconds": 3.458333,
+      "voiceover": "Lakini si magic formula; watu na context hutofautiana.",
+      "caption": {
+        "text": "Lakini si magic formula;\nwatu na context hutofautiana.",
+        "highlight": "magic formula",
+        "startFrame": 946,
+        "endFrameExclusive": 1029
+      },
+      "beat": "nuance",
+      "workerPose": "listen",
+      "coachPose": "open",
+      "visualCue": "not-magic",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.62,
+        "effort": 0.54,
+        "growth": 0.58
+      },
+      "cameraMotion": "hold"
+    },
+    {
+      "id": "scene-16",
+      "shotNumber": 16,
+      "startFrame": 1029,
+      "endFrameExclusive": 1102,
+      "durationFrames": 73,
+      "startSeconds": 42.875,
+      "endSeconds": 45.916667,
+      "durationSeconds": 3.041667,
+      "voiceover": "Badala ya genius, sema: “Ume-check sources vizuri.”",
+      "caption": {
+        "text": "Badala ya genius, sema:\n“Ume-check sources vizuri.”",
+        "highlight": "sources vizuri",
+        "startFrame": 1029,
+        "endFrameExclusive": 1102
+      },
+      "beat": "feedback",
+      "workerPose": "coach",
+      "coachPose": "specific",
+      "visualCue": "bubble",
+      "dialogue": "Ume-check sources vizuri.",
+      "meters": {
+        "comfort": 0.68,
+        "effort": 0.7,
+        "growth": 0.78
+      },
+      "cameraMotion": "slide_right"
+    },
+    {
+      "id": "scene-17",
+      "shotNumber": 17,
+      "startFrame": 1102,
+      "endFrameExclusive": 1154,
+      "durationFrames": 52,
+      "startSeconds": 45.916667,
+      "endSeconds": 48.083333,
+      "durationSeconds": 2.166667,
+      "voiceover": "Kisha: “Chart haiko clear—ongeza labels.”",
+      "caption": {
+        "text": "“Chart haiko clear—\nongeza labels.”",
+        "highlight": "ongeza labels",
+        "startFrame": 1102,
+        "endFrameExclusive": 1154
+      },
+      "beat": "feedback",
+      "workerPose": "point",
+      "coachPose": "specific",
+      "visualCue": "chart-label",
+      "dialogue": "Chart haiko clear—ongeza labels.",
+      "meters": {
+        "comfort": 0.74,
+        "effort": 0.74,
+        "growth": 0.82
+      },
+      "cameraMotion": "punch_in"
+    },
+    {
+      "id": "scene-18",
+      "shotNumber": 18,
+      "startFrame": 1154,
+      "endFrameExclusive": 1216,
+      "durationFrames": 62,
+      "startSeconds": 48.083333,
+      "endSeconds": 50.666667,
+      "durationSeconds": 2.583333,
+      "voiceover": "Mpe nafasi tena—tools, time, na support.",
+      "caption": {
+        "text": "Mpe nafasi tena—\ntools, time, na support.",
+        "highlight": "support",
+        "startFrame": 1154,
+        "endFrameExclusive": 1216
+      },
+      "beat": "feedback",
+      "workerPose": "offer",
+      "coachPose": "support",
+      "visualCue": "tools-time-support",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.82,
+        "effort": 0.82,
+        "growth": 0.88
+      },
+      "cameraMotion": "hold"
+    },
+    {
+      "id": "scene-19",
+      "shotNumber": 19,
+      "startFrame": 1216,
+      "endFrameExclusive": 1278,
+      "durationFrames": 62,
+      "startSeconds": 50.666667,
+      "endSeconds": 53.25,
+      "durationSeconds": 2.583333,
+      "voiceover": "Hii si reverse psychology ya kum-manipulate.",
+      "caption": {
+        "text": "Hii si reverse psychology\nya kum-manipulate.",
+        "highlight": "si reverse psychology",
+        "startFrame": 1216,
+        "endFrameExclusive": 1278
+      },
+      "beat": "feedback",
+      "workerPose": "direct",
+      "coachPose": "calm",
+      "visualCue": "no-manipulation",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.82,
+        "effort": 0.76,
+        "growth": 0.9
+      },
+      "cameraMotion": "slide_left"
+    },
+    {
+      "id": "scene-20",
+      "shotNumber": 20,
+      "startFrame": 1278,
+      "endFrameExclusive": 1392,
+      "durationFrames": 114,
+      "startSeconds": 53.25,
+      "endSeconds": 58.0,
+      "durationSeconds": 4.75,
+      "voiceover": "Feedback: strong point, next step. Pongezi ziwe genuine. Follow Akili Hack.",
+      "caption": {
+        "text": "Feedback: strong point, next step.\nPongezi ziwe genuine.",
+        "highlight": "genuine",
+        "startFrame": 1278,
+        "endFrameExclusive": 1392
+      },
+      "beat": "outro",
+      "workerPose": "confident",
+      "coachPose": "warm",
+      "visualCue": "end-card",
+      "dialogue": "",
+      "meters": {
+        "comfort": 0.85,
+        "effort": 0.84,
+        "growth": 0.86
+      },
+      "cameraMotion": "hold"
+    }
+  ],
+  "meterScale": {
+    "labels": [
+      "COMFORT",
+      "EFFORT",
+      "GROWTH"
+    ],
+    "range": [
+      0,
+      1
+    ],
+    "note": "Illustrative storytelling gauges only. Values are not measured traits, performance outcomes, or research data."
+  },
+  "researchSources": [
+    {
+      "citation": "Mueller, C. M., & Dweck, C. S. (1998). Praise for intelligence can undermine children’s motivation and performance. Journal of Personality and Social Psychology, 75(1), 33–52.",
+      "doi": "10.1037/0022-3514.75.1.33",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9686450/",
+      "scope": "Six controlled studies; primarily fifth-grade children. The authors reported differences between intelligence praise and effort praise in goals and post-failure responses. Not workplace research."
+    },
+    {
+      "citation": "Kamins, M. L., & Dweck, C. S. (1999). Person versus process praise and criticism: Implications for contingent self-worth and coping. Developmental Psychology, 35(3), 835–847.",
+      "doi": "10.1037/0012-1649.35.3.835",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10380873/",
+      "scope": "Two studies with children ages 5–6 using role-play tasks. Process feedback was compared with person feedback around setbacks; not workplace research."
+    }
+  ],
+  "researchEvidence": {
+    "displayOnSceneIds": [
+      "scene-13",
+      "scene-14"
+    ],
+    "shortLabel": "Controlled child studies · not workplace trials",
+    "citations": "Mueller & Dweck (1998) · Kamins & Dweck (1999)",
+    "notWorkplaceEvidence": true
+  },
+  "reviewRender": {
+    "path": "exports-v01/akili-hack-the-compliment-trap-sw-en-v01-review-draft.mp4",
+    "status": "uploaded-review-draft-unapproved-scratch-narration",
+    "narrationApproved": false,
+    "frameCount": 1392,
+    "durationSeconds": 58,
+    "fps": 24,
+    "width": 720,
+    "height": 1280,
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "colorRange": "limited",
+    "colorSpace": "bt709",
+    "audioCodec": "aac",
+    "audioSampleRate": 48000,
+    "audioChannels": 2,
+    "fileBytes": 10412926,
+    "captionsPath": "audio-v01/captions-v01-sw-en.srt",
+    "fullDecode": "passed",
+    "captionCues": 20,
+    "sharingPermissionsChanged": false,
+    "driveUploadConfirmed": true,
+    "driveFileId": "14nhic_vq44dSsq89sgF6dAhNL4M5X6qT",
+    "driveFileName": "Akili Hack — Video 4 v01 review draft — BT.709 (scratch Swanglish narration).mp4",
+    "driveWebViewLink": "https://drive.google.com/file/d/14nhic_vq44dSsq89sgF6dAhNL4M5X6qT/view?usp=drivesdk",
+    "driveFolderContext": "Same My Drive review folder as the Video 3 and earlier Akili Hack review drafts"
+  }
+}
